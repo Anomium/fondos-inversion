@@ -1,0 +1,19 @@
+server:
+  port: 8080
+  # servlet:
+    # context-path: /api/v1
+
+spring:
+  application:
+    name: fondos
+
+  # Configuraci�n MongoDB
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: spring_boot_test
+      # Si tienes autenticaci�n, descomenta estas l�neas:
+      # username: tu_usuario
+      # password: tu_password
+      # authentication-database: admin
